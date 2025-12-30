@@ -11,6 +11,31 @@
 - **我是酒馆/油猴脚本玩家** 👉 [API 服务指南](User-Guide-API)
 - **报错了！救命！** 👉 [疑难杂症排查 (FAQ)](Advanced-FAQ)
 
+## 🧭 界面导航 (UI Tour)
+
+![](https://raw.githubusercontent.com/Moeary/pic_bed/main/img/202512302316311.png)
+
+软件左侧的侧边栏是你操控一切的驾驶舱。我们将它分为**功能导航区**和**工具操作区**，点击下方链接查看详细说明：
+
+### 顶部：核心功能区
+*   ✏️ **[文本编辑 (Text Editor)](User-Guide-Text-Editor)**
+    *   *这是你的创作主战场。输入文本、分配角色、插入情感标签都在这里完成。*
+*   📅 **[任务计划 (Task List)](User-Guide-Task-List)**
+    *   *生成的“候车室”。查看进度、重试失败段落、合并音频文件。*
+*   🎙️ **[语音设置 (Voice Config)](User-Guide-Voice-Config)**
+    *   *角色的“化妆间”。捏人、选音色、定颜色、管理你的声优库。*
+*   🌐 **[TTS API 服务 (API Service)](User-Guide-API-Service)**
+    *   *连接外部世界的通道。对接酒馆 (SillyTavern) 或浏览器朗读脚本。*
+
+### 底部：工具操作区
+*   ▷ **[模型管理 (Model Management)](User-Guide-Tools-Settings#模型管理)**
+    *   *手动加载/卸载模型，显存不够用时的救命稻草。*
+*   ☀ **[外观与设置 (Settings)](User-Guide-Tools-Settings#外观与设置)**
+    *   *切换深色/浅色主题，调整软件全局参数。*
+
+*   📝 **[文本编辑 (Text Editor)](User-Guide-Text-Editor)**：创作的核心区域。写剧本、分角色、加特效都在这。
+*   ⚙️ **[设置 (Settings)](User-Guide-Setting-Page)**：换个主题，或者看看关于信息。
+
 ## ✨ 为什么选择我们？
 
 *   **颜值即正义**：告别黑乎乎的命令行，我们有漂亮的 GUI。
