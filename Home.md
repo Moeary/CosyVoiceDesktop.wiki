@@ -28,12 +28,12 @@
     *   *连接外部世界的通道。对接酒馆 (SillyTavern) 或浏览器朗读脚本。*
 
 ### 底部：工具操作区
-*   ▷ **[模型管理 (Model Management)](User-Guide-Tools-Settings#模型管理)**
+*   ▷ **模型管理 (Model Management)**
     *   *手动加载/卸载模型，显存不够用时的救命稻草。*
-*   ☀ **[外观与设置 (Settings)](User-Guide-Tools-Settings#外观与设置)**
+*   ☀ **外观与设置 (Settings)**
     *   *切换深色/浅色主题，调整软件全局参数。*
-
-*   📝 **[文本编辑 (Text Editor)](User-Guide-Text-Editor)**：创作的核心区域。写剧本、分角色、加特效都在这。
+*   🧿  **GITHUB仓库链接**,
+    *   *点击即可自动跳转到仓库目录*
 *   ⚙️ **[设置 (Settings)](User-Guide-Setting-Page)**：换个主题，或者看看关于信息。
 
 ## ✨ 为什么选择我们？
