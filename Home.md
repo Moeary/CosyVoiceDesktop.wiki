@@ -34,7 +34,7 @@
     *   *切换深色/浅色主题，调整软件全局参数。*
 *   🧿  **GITHUB仓库链接**,
     *   *点击即可自动跳转到仓库目录*
-*   ⚙️ **[设置 (Settings)](User-Guide-Setting-Page)**：换个主题，或者看看关于信息。
+*   ⚙️ **[设置 (Settings)](User-Guide-Setting-Page)**：前往设置页面设置一些关键参数。
 
 ## ✨ 为什么选择我们？
 
