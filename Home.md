@@ -1,4 +1,4 @@
-# 欢迎来到 CosyVoice Desktop 维基百科 (不是)
+# 欢迎来到 CosyVoiceDesktop的百科
 
 这里是 **CosyVoice Desktop** 的官方文档库。如果你厌倦了自己朗读那几百万字的小说，或者想让你的二次元老婆/老公在电脑里“活”过来，那你来对地方了。
 
