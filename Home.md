@@ -24,7 +24,7 @@
     *   *生成的“候车室”。查看进度、重试失败段落、合并音频文件。*
 *   🎙️ **[语音设置 (Voice Config)](User-Guide-Voice-Config)**
     *   *角色的“化妆间”。捏人、选音色、定颜色、管理你的声优库。*
-*   🌐 **[TTS API 服务 (API Service)](User-Guide-API-Service)**
+*   🌐 **[TTS API 服务 (API Service)](User-Guide-API)**
     *   *连接外部世界的通道。对接酒馆 (SillyTavern) 或浏览器朗读脚本。*
 
 ### 底部：工具操作区
