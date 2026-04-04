@@ -1,6 +1,6 @@
 # 文本编辑：梦开始的地方
 
-<img width="3712" height="1080" alt="image" src="https://github.com/user-attachments/assets/81c79f58-09ad-4116-a859-1ab5dff7ef05" />
+<img width="3712" height="720" alt="image" src="https://github.com/user-attachments/assets/81c79f58-09ad-4116-a859-1ab5dff7ef05" />
 
 这里是你的剧本工坊。别看它长得像记事本，它可是懂“魔法”的。
 
