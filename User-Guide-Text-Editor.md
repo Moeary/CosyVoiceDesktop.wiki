@@ -1,6 +1,6 @@
 # 文本编辑：梦开始的地方
 
-![](https://raw.githubusercontent.com/Moeary/pic_bed/main/img/202512302320403.png)
+<img width="3712" height="2160" alt="image" src="https://github.com/user-attachments/assets/81c79f58-09ad-4116-a859-1ab5dff7ef05" />
 
 这里是你的剧本工坊。别看它长得像记事本，它可是懂“魔法”的。
 
