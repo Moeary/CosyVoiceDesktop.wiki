@@ -1,5 +1,7 @@
 # 欢迎来到 CosyVoiceDesktop的百科
 
+因为V1.6版本删掉了Readme里面的一堆东西,现在是待施工中的状态,如果有需求可以再回去看[V1.5版本的Readme](https://github.com/Moeary/CosyVoiceDesktop/tree/V1.5)
+
 这里是 **CosyVoice Desktop** 的官方文档库。如果你厌倦了自己朗读那几百万字的小说，或者想让你的二次元老婆/老公在电脑里“活”过来，那你来对地方了。
 
 本项目基于阿里通义实验室的 CosyVoice 大模型，套上了一个漂亮的壳子（PyQt5 + Fluent Design），旨在让“文本转语音”这件事变得像泡面一样简单——虽然偶尔也需要你烧点开水。
